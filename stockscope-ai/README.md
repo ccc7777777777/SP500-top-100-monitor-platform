@@ -1,6 +1,6 @@
 # StockScope AI
 
-A visually distinct, static-first research dashboard for the 100 largest S&P 500 constituents. The website is suitable for Cloudflare Pages and its dataset is rebuilt each weekday using free sources.
+A visually distinct, static-first research dashboard for 500 leading S&P 500 constituents. The website is suitable for Cloudflare and its dataset is rebuilt each weekday using free sources.
 
 ## Run locally
 
@@ -28,7 +28,7 @@ After moving the folder, recreate `.venv` because Python virtual environments co
 
 ## Data definitions and limitations
 
-- **Universe:** current S&P 500 constituent list from Wikipedia, ranked by Yahoo Finance market capitalisation; top 100 selected.
+- **Universe:** current S&P 500 constituent list from Wikipedia, ranked by market capitalisation; top 500 selected (the index can contain slightly more than 500 securities when companies have multiple share classes).
 - **Latest price:** latest value returned by Yahoo Finance, which may be delayed.
 - **P/E and P/B:** trailing P/E is preferred; forward P/E is the fallback. Missing values remain blank.
 - **Sharpe:** annualised from one year of adjusted daily returns, using a 4% annual risk-free assumption.

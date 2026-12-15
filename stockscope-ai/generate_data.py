@@ -53,7 +53,9 @@ def market_caps(frame: pd.DataFrame) -> dict[str, float]:
     wanted = set(frame["Yahoo"])
     caps: dict[str, float] = {}
     headers = {"User-Agent": "Mozilla/5.0 StockScopeAI/1.0"}
-    for page in range(1, 6):
+    # Scan enough of the global ranking to cover even the smallest S&P 500
+    # constituents, then stop as soon as every constituent has a market cap.
+    for page in range(1, 31):
         response = requests.get(
             f"https://companiesmarketcap.com/page/{page}/", headers=headers, timeout=30
         )
@@ -75,7 +77,7 @@ def market_caps(frame: pd.DataFrame) -> dict[str, float]:
                 continue
             if symbol in wanted:
                 caps[symbol] = cap
-        if len(caps) >= 120:
+        if len(caps) >= len(wanted):
             break
     return caps
 
@@ -189,9 +191,9 @@ def stock_record(row, cap: float, rank: int) -> dict:
 def main():
     frame = constituents()
     caps = market_caps(frame)
-    ranked = frame[frame["Yahoo"].isin(caps)].copy()
+    ranked = frame.copy()
     ranked["MarketCap"] = ranked["Yahoo"].map(caps)
-    ranked = ranked.sort_values("MarketCap", ascending=False).head(100)
+    ranked = ranked.sort_values("MarketCap", ascending=False, na_position="last").head(500)
 
     jobs = [(rank, row) for rank, (_, row) in enumerate(ranked.iterrows(), start=1)]
     records = []
@@ -204,14 +206,14 @@ def main():
             rank, symbol = futures[future]
             try:
                 records.append(future.result())
-                print(f"[{len(records):03}/100] {symbol}", flush=True)
+                print(f"[{len(records):03}/{len(jobs)}] {symbol}", flush=True)
             except Exception as exc:
                 print(f"Skipped {symbol}: {exc}", flush=True)
     records.sort(key=lambda item: item["rank"])
 
     payload = {
         "asOf": datetime.now(timezone.utc).isoformat(),
-        "methodology": "S&P 500 constituents ranked by latest available market capitalization; top 100 selected.",
+        "methodology": "S&P 500 constituents ranked by latest available market capitalization; top 500 selected.",
         "riskFreeRate": 0.04,
         "sources": ["Yahoo Finance", "Wikipedia S&P 500 constituents"],
         "stocks": records,

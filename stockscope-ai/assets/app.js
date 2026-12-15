@@ -15,6 +15,6 @@ function openDetail(t){const x=stocks.find(s=>s.ticker===t);$('#detail').innerHT
 function close(){ $('#drawer').classList.remove('open');$('#backdrop').classList.remove('open');}
 $('#search').addEventListener('input',render);$('#sector').addEventListener('change',render);$('#close').onclick=close;$('#backdrop').onclick=close;
 document.querySelectorAll('th[data-key]').forEach(th=>th.onclick=()=>{const k=th.dataset.key;if(sortKey===k)ascending=!ascending;else{sortKey=k;ascending=true}render()});
-$('#export').onclick=()=>{const fields=['rank','ticker','company','sector','exchange','price','marketCap','pe','priceToBook','sharpe','debtToEquity','totalAssets','netAssets','revenue','profit'];const csv=[fields.join(','),...filtered().map(x=>fields.map(k=>`"${String(x[k]??'').replaceAll('"','""')}"`).join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='stockscope-top-100.csv';a.click()};
+$('#export').onclick=()=>{const fields=['rank','ticker','company','sector','exchange','price','marketCap','pe','priceToBook','sharpe','debtToEquity','totalAssets','netAssets','revenue','profit'];const csv=[fields.join(','),...filtered().map(x=>fields.map(k=>`"${String(x[k]??'').replaceAll('"','""')}"`).join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='stockscope-sp500.csv';a.click()};
 load();
 

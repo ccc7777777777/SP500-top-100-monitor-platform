@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sp500-top-100-monitor-platform",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./stockscope-ai",
+    "not_found_handling": "404-page"
+  }
+}
