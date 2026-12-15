@@ -2,6 +2,10 @@
 
 A visually distinct, static-first research dashboard for 500 leading S&P 500 constituents. The website is suitable for Cloudflare and its dataset is rebuilt each weekday using free sources.
 
+## Live Website
+
+[Open the S&P 500 Monitor Platform](https://sp500-top-100-monitor-platform.tangruirui7.workers.dev/#market)
+
 ## Run locally
 
 ```bash
