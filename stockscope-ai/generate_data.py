@@ -167,7 +167,9 @@ def stock_record(row, cap: float, rank: int) -> dict:
         "currency": chart.get("currency") or "USD",
         "price": chart.get("price"),
         "marketCap": clean_number(cap),
-        "pe": clean_number(cap / profit) if profit and profit > 0 else None,
+        # Keep negative P/E values for loss-making companies; only zero or
+        # unavailable earnings make the ratio incalculable.
+        "pe": clean_number(cap / profit) if profit is not None and profit != 0 else None,
         "priceToBook": clean_number(cap / equity) if equity and equity > 0 else None,
         "debtToEquity": clean_number(leverage_value / equity) if leverage_value is not None and equity and equity > 0 else None,
         "debtToEquityMethod": "total debt / equity" if debt is not None else "total liabilities / equity proxy",
