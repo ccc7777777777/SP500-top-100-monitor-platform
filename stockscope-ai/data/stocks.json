@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T02:43:38.930917+00:00",
+  "asOf": "2027-01-02T02:42:18.567048+00:00",
   "methodology": "S&P 500 constituents ranked by latest available market capitalization; top 500 selected.",
   "riskFreeRate": 0.04,
   "sources": [
@@ -7201,6 +7201,35 @@
     },
     {
       "rank": 249,
+      "ticker": "SYY",
+      "yahooTicker": "SYY",
+      "company": "Sysco",
+      "sector": "Consumer Staples",
+      "subIndustry": "Food Distributors",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "price": 77.55,
+      "marketCap": 45271425024.0,
+      "pe": 25.76632044621514,
+      "priceToBook": 16.981029641410352,
+      "debtToEquity": 3.971561890472618,
+      "debtToEquityMethod": "total debt / equity",
+      "totalAssets": 28397000000.0,
+      "netAssets": 2666000000.0,
+      "revenue": 84553000000.0,
+      "profit": 1757000000.0,
+      "sharpe": 0.240844927037734,
+      "website": null,
+      "summary": null,
+      "isin": null,
+      "segments": {
+        "status": "Annual report review required",
+        "note": "Yahoo Finance does not provide standardized business/geographic segment assets, net assets, revenue and profit."
+      },
+      "sourceUrl": "https://finance.yahoo.com/quote/SYY"
+    },
+    {
+      "rank": 250,
       "ticker": "PYPL",
       "yahooTicker": "PYPL",
       "company": "PayPal",
@@ -7229,7 +7258,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/PYPL"
     },
     {
-      "rank": 250,
+      "rank": 251,
       "ticker": "IQV",
       "yahooTicker": "IQV",
       "company": "IQVIA",
@@ -7258,7 +7287,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/IQV"
     },
     {
-      "rank": 251,
+      "rank": 252,
       "ticker": "ROP",
       "yahooTicker": "ROP",
       "company": "Roper Technologies",
@@ -7287,7 +7316,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/ROP"
     },
     {
-      "rank": 252,
+      "rank": 253,
       "ticker": "BIIB",
       "yahooTicker": "BIIB",
       "company": "Biogen",
@@ -7316,7 +7345,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/BIIB"
     },
     {
-      "rank": 253,
+      "rank": 254,
       "ticker": "EXC",
       "yahooTicker": "EXC",
       "company": "Exelon",
@@ -7345,7 +7374,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/EXC"
     },
     {
-      "rank": 254,
+      "rank": 255,
       "ticker": "LYV",
       "yahooTicker": "LYV",
       "company": "Live Nation Entertainment",
@@ -7374,7 +7403,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/LYV"
     },
     {
-      "rank": 255,
+      "rank": 256,
       "ticker": "YUM",
       "yahooTicker": "YUM",
       "company": "Yum! Brands",
@@ -7403,7 +7432,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/YUM"
     },
     {
-      "rank": 256,
+      "rank": 257,
       "ticker": "OKTA",
       "yahooTicker": "OKTA",
       "company": "Okta, Inc.",
@@ -7432,7 +7461,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/OKTA"
     },
     {
-      "rank": 257,
+      "rank": 258,
       "ticker": "VYLR",
       "yahooTicker": "VYLR",
       "company": "Vylor",
@@ -7461,7 +7490,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/VYLR"
     },
     {
-      "rank": 258,
+      "rank": 259,
       "ticker": "XYZ",
       "yahooTicker": "XYZ",
       "company": "Block, Inc.",
@@ -7490,7 +7519,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/XYZ"
     },
     {
-      "rank": 259,
+      "rank": 260,
       "ticker": "ED",
       "yahooTicker": "ED",
       "company": "Consolidated Edison",
@@ -7519,7 +7548,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/ED"
     },
     {
-      "rank": 260,
+      "rank": 261,
       "ticker": "ROK",
       "yahooTicker": "ROK",
       "company": "Rockwell Automation",
@@ -7548,7 +7577,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/ROK"
     },
     {
-      "rank": 261,
+      "rank": 262,
       "ticker": "EBAY",
       "yahooTicker": "EBAY",
       "company": "eBay Inc.",
@@ -7577,7 +7606,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/EBAY"
     },
     {
-      "rank": 262,
+      "rank": 263,
       "ticker": "ARES",
       "yahooTicker": "ARES",
       "company": "Ares Management",
@@ -7606,7 +7635,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/ARES"
     },
     {
-      "rank": 263,
+      "rank": 264,
       "ticker": "STT",
       "yahooTicker": "STT",
       "company": "State Street Corporation",
@@ -7635,7 +7664,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/STT"
     },
     {
-      "rank": 264,
+      "rank": 265,
       "ticker": "TKO",
       "yahooTicker": "TKO",
       "company": "TKO Group Holdings",
@@ -7664,7 +7693,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/TKO"
     },
     {
-      "rank": 265,
+      "rank": 266,
       "ticker": "FITB",
       "yahooTicker": "FITB",
       "company": "Fifth Third Bancorp",
@@ -7693,7 +7722,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/FITB"
     },
     {
-      "rank": 266,
+      "rank": 267,
       "ticker": "AMP",
       "yahooTicker": "AMP",
       "company": "Ameriprise Financial",
@@ -7722,7 +7751,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/AMP"
     },
     {
-      "rank": 267,
+      "rank": 268,
       "ticker": "RKT",
       "yahooTicker": "RKT",
       "company": "Rocket Companies",
@@ -7751,7 +7780,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/RKT"
     },
     {
-      "rank": 268,
+      "rank": 269,
       "ticker": "PAYX",
       "yahooTicker": "PAYX",
       "company": "Paychex",
@@ -7780,7 +7809,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/PAYX"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "ticker": "SKYD",
       "yahooTicker": "SKYD",
       "company": "Skydance",
@@ -7809,7 +7838,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/SKYD"
     },
     {
-      "rank": 270,
+      "rank": 271,
       "ticker": "FIX",
       "yahooTicker": "FIX",
       "company": "Comfort Systems USA",
@@ -7838,7 +7867,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/FIX"
     },
     {
-      "rank": 271,
+      "rank": 272,
       "ticker": "CBOE",
       "yahooTicker": "CBOE",
       "company": "Cboe Global Markets",
@@ -7867,7 +7896,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/CBOE"
     },
     {
-      "rank": 272,
+      "rank": 273,
       "ticker": "AIG",
       "yahooTicker": "AIG",
       "company": "American International Group",
@@ -7896,7 +7925,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/AIG"
     },
     {
-      "rank": 273,
+      "rank": 274,
       "ticker": "WDAY",
       "yahooTicker": "WDAY",
       "company": "Workday, Inc.",
@@ -7925,7 +7954,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/WDAY"
     },
     {
-      "rank": 274,
+      "rank": 275,
       "ticker": "KR",
       "yahooTicker": "KR",
       "company": "Kroger",
@@ -7954,7 +7983,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/KR"
     },
     {
-      "rank": 275,
+      "rank": 276,
       "ticker": "NTAP",
       "yahooTicker": "NTAP",
       "company": "NetApp",
@@ -7983,7 +8012,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/NTAP"
     },
     {
-      "rank": 276,
+      "rank": 277,
       "ticker": "MLM",
       "yahooTicker": "MLM",
       "company": "Martin Marietta Materials",
@@ -8012,7 +8041,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/MLM"
     },
     {
-      "rank": 277,
+      "rank": 278,
       "ticker": "CBRE",
       "yahooTicker": "CBRE",
       "company": "CBRE Group",
@@ -8041,7 +8070,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/CBRE"
     },
     {
-      "rank": 278,
+      "rank": 279,
       "ticker": "CARR",
       "yahooTicker": "CARR",
       "company": "Carrier Global",
@@ -8070,7 +8099,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/CARR"
     },
     {
-      "rank": 279,
+      "rank": 280,
       "ticker": "CCL",
       "yahooTicker": "CCL",
       "company": "Carnival Corporation",
@@ -8099,7 +8128,7 @@
       "sourceUrl": "https://finance.yahoo.com/quote/CCL"
     },
     {
-      "rank": 280,
+      "rank": 281,
       "ticker": "TTWO",
       "yahooTicker": "TTWO",
       "company": "Take-Two Interactive",
@@ -8126,35 +8155,6 @@
         "note": "Yahoo Finance does not provide standardized business/geographic segment assets, net assets, revenue and profit."
       },
       "sourceUrl": "https://finance.yahoo.com/quote/TTWO"
-    },
-    {
-      "rank": 281,
-      "ticker": "SYY",
-      "yahooTicker": "SYY",
-      "company": "Sysco",
-      "sector": "Consumer Staples",
-      "subIndustry": "Food Distributors",
-      "exchange": "NYSE",
-      "currency": "USD",
-      "price": 77.55,
-      "marketCap": 38175596544.0,
-      "pe": 21.72771573363688,
-      "priceToBook": 14.319428561140285,
-      "debtToEquity": 3.971561890472618,
-      "debtToEquityMethod": "total debt / equity",
-      "totalAssets": 28397000000.0,
-      "netAssets": 2666000000.0,
-      "revenue": 84553000000.0,
-      "profit": 1757000000.0,
-      "sharpe": 0.240844927037734,
-      "website": null,
-      "summary": null,
-      "isin": null,
-      "segments": {
-        "status": "Annual report review required",
-        "note": "Yahoo Finance does not provide standardized business/geographic segment assets, net assets, revenue and profit."
-      },
-      "sourceUrl": "https://finance.yahoo.com/quote/SYY"
     },
     {
       "rank": 282,
@@ -12661,9 +12661,9 @@
       "exchange": "NasdaqGS",
       "currency": "USD",
       "price": 29.61,
-      "marketCap": 15854731264.0,
-      "pe": 27.66968806980803,
-      "priceToBook": 1.859574391742904,
+      "marketCap": 15853518848.0,
+      "pe": 27.667572160558464,
+      "priceToBook": 1.859432189537884,
       "debtToEquity": 0.23328641801548206,
       "debtToEquityMethod": "total debt / equity",
       "totalAssets": 15544000000.0,
